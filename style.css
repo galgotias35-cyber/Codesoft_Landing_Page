@@ -1,0 +1,151 @@
+/* Basic Reset and Global Styles */
+* {
+    /* Apply Box Model for easy padding/border management */
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f9; /* Light background */
+    color: #333; /* Dark text */
+}
+
+/* --- Header Styling (Using Flexbox for Navigation) --- */
+header {
+    background-color: #333;
+    color: white;
+    padding: 1rem 2rem;
+    /* Use Flexbox to align logo and navigation */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex; /* Flexbox for horizontal navigation links */
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #555;
+    border-radius: 5px;
+}
+
+/* --- Hero Section Styling (Centering Content) --- */
+.hero {
+    background-color: #007bff; /* Primary Brand Color */
+    color: white;
+    padding: 4rem 2rem;
+    text-align: center;
+    min-height: 40vh;
+
+    /* Center content vertically and horizontally */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.cta-button {
+    background-color: #ffc107; /* Secondary Action Color */
+    color: #333;
+    text-decoration: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #e0a800;
+}
+
+/* --- Features Section Styling (Creating Columns with Flexbox) --- */
+.features {
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.features h2 {
+    margin-bottom: 2rem;
+    font-size: 2rem;
+}
+
+.feature-container {
+    /* Use Flexbox to create three columns */
+    display: flex;
+    gap: 20px; /* Space between the boxes/columns */
+    justify-content: center;
+    flex-wrap: wrap; /* Allows wrapping on smaller screens */
+}
+
+.feature-box {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    /* Make each box take up roughly 1/3 of the space */
+    flex: 1; 
+    min-width: 280px; /* Ensures boxes don't get too small */
+}
+
+.feature-box h3 {
+    color: #007bff;
+    margin-bottom: 10px;
+}
+
+/* --- Footer Styling --- */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 1.5rem 2rem;
+    font-size: 0.9rem;
+}
+
+footer .social-links a {
+    color: #ffc107;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+footer .social-links a:hover {
+    text-decoration: underline;
+}
+
+/* Optional: Basic Responsiveness for smaller screens */
+@media (max-width: 768px) {
+    .feature-container {
+        /* On smaller screens, allow boxes to stack */
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .feature-box {
+        min-width: 90%;
+    }
+}
